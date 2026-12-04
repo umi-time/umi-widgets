@@ -1,3 +1,5 @@
+import { UmiTimeChangeDetail } from "../umi-time-explorer/umi-time-explorer";
+
 /**
  * Supported attributes for the <umi-demo-bouncing-clock> element.
  */
@@ -534,9 +536,9 @@ export class UmiDemoBouncingClock extends HTMLElement {
     const umiClock = this.shadow.getElementById("umi-clock");
 
     explorer?.addEventListener("umi-time-change", ((event: Event) => {
-      const custom = event as CustomEvent<number>;
+      const custom = event as CustomEvent<UmiTimeChangeDetail>;
 
-      umiClock?.setAttribute("offset", String(custom.detail));
+      umiClock?.setAttribute("offset", String(custom.detail.offset));
     }) as EventListener);
   }
 

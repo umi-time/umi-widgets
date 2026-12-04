@@ -1,4 +1,6 @@
-# Third-Party Assets
+# Third-Party Notices
+
+This project includes third-party assets that are governed by their own licenses rather than the repository's MIT license.
 
 ## umi-world-map Asset: mercator.svg
 

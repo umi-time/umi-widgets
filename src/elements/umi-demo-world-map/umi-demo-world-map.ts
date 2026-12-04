@@ -298,7 +298,7 @@ export class UmiDemoWorldMap extends HTMLElement {
         return;
       }
 
-      worldMap?.setAttribute("offset", String(event.detail));
+      worldMap?.setAttribute("offset", String(event.detail.offset));
     }) as EventListener);
 
     mapLayers?.addEventListener("umi-option-change", ((event) => {
