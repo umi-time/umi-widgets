@@ -1,5 +1,5 @@
 // src/elements/umi-world-map/umi-world-map.ts
-import defaultMapSvg from "./assets/mercator.svg";
+import { mercatorSvg as defaultMapSvg } from "./assets/mercator.svg";
 
 const DEFAULT_MAP_KEY = "__default__";
 

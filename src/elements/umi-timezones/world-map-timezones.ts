@@ -1,4 +1,4 @@
-import defaultTimezoneData from "./assets/timezones.json"; // Adjust relative path to your JSON
+import { defaultTimezoneData } from "./assets/timezones.data";
 import {
   mercatorProject,
   MAP_MIN_LATITUDE,

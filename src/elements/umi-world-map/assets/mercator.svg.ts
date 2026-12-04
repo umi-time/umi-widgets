@@ -1,4 +1,5 @@
-<svg xmlns:osb="http://www.openswatchbook.org/uri/2009/osb" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:svg="http://www.w3.org/2000/svg" xmlns="http://www.w3.org/2000/svg" xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" viewBox="0 0 1652.4702 1220.6385" x="0px" y="0px" width="1652.4702" height="1220.6384" xml:space="preserve" enable-background="new 0 0 1576 1102" version="1.1" id="svg3667" inkscape:version="0.48.0 r9654" sodipodi:docname="Commonwealth of Nations.svg">
+// src/elements/umi-world-map/assets/mercator.svg.ts
+export const mercatorSvg = `<svg xmlns:osb="http://www.openswatchbook.org/uri/2009/osb" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:svg="http://www.w3.org/2000/svg" xmlns="http://www.w3.org/2000/svg" xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" viewBox="0 0 1652.4702 1220.6385" x="0px" y="0px" width="1652.4702" height="1220.6384" xml:space="preserve" enable-background="new 0 0 1576 1102" version="1.1" id="svg3667" inkscape:version="0.48.0 r9654" sodipodi:docname="Commonwealth of Nations.svg">
 	<metadata id="metadata4347">
 		<rdf:RDF>
 			<cc:Work rdf:about="">
@@ -385,4 +386,4 @@
 	<text xml:space="preserve" style="font-size:32.00000189px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;line-height:125%;letter-spacing:0px;word-spacing:0px;fill:#000000;fill-opacity:1;stroke:none;font-family:Times New Roman;-inkscape-font-specification:Times New Roman" x="48.199898" y="654.28961" id="text10246" sodipodi:linespacing="125%" transform="translate(-5.6337586e-5,0)">
 		<tspan sodipodi:role="line" id="tspan10248" x="48.199898" y="654.28961"/>
 	</text>
-</svg>
+</svg>`;
