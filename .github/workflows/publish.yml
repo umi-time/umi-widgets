@@ -1,4 +1,4 @@
-name: Publish to npm
+name: Publish to npm & JSR
 
 on:
   release:
@@ -19,8 +19,9 @@ jobs:
         uses: actions/setup-node@v4
         with:
           node-version: "22"
-          registry-url: "https://npmjs.org"
+          registry-url: "https://registry.npmjs.org"
 
+      # Upgrade npm globally to support staged publishing
       - name: Upgrade npm CLI
         run: npm i -g npm@11.15.0
 
@@ -43,3 +44,6 @@ jobs:
   
       - name: Stage Package via Trusted Publishing
         run: npm stage publish
+
+      - name: Publish to JSR
+        run: npx jsr publish

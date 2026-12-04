@@ -2,7 +2,23 @@
   "name": "@umi-time/widgets",
   "version": "1.0.0",
   "license": "MIT",
-  "exports": "./src/index.ts",
+  "exports": {
+    ".": "./src/index.ts",
+    "./elements": "./src/elements/index.ts",
+    "./elements/umi-clock": "./src/elements/umi-clock/index.ts",
+    "./elements/umi-demo-bouncing-clock": "./src/elements/umi-demo-bouncing-clock/index.ts",
+    "./elements/umi-demo-world-map": "./src/elements/umi-demo-world-map/index.ts",
+    "./elements/umi-location": "./src/elements/umi-location/index.ts",
+    "./elements/umi-options-menu": "./src/elements/umi-options-menu/index.ts",
+    "./elements/umi-readout": "./src/elements/umi-readout/index.ts",
+    "./elements/umi-time-explorer": "./src/elements/umi-time-explorer/index.ts",
+    "./elements/umi-timeline": "./src/elements/umi-timeline/index.ts",
+    "./elements/umi-timestamp": "./src/elements/umi-timestamp/index.ts",
+    "./elements/umi-timezones": "./src/elements/umi-timezones/index.ts",
+    "./elements/umi-tip": "./src/elements/umi-tip/index.ts",
+    "./elements/umi-tip-rotator": "./src/elements/umi-tip-rotator/index.ts",
+    "./elements/umi-world-map": "./src/elements/umi-world-map/index.ts"
+  },
   "publish": {
     "include": [
       "jsr.json",

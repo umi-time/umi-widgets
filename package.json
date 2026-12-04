@@ -3,6 +3,9 @@
   "version": "1.0.0",
   "description": "Official Web Components and interactive UI widgets for Umi‑Time",
   "author": "Daniel Brannon <contact@umitime.com> and Umi-Time contributors",
+  "publishConfig": {
+    "access": "public"
+  },
   "bugs": {
     "url": "https://github.com/umi-time/umi-widgets/issues",
     "email": "security@umitime.com"
@@ -10,7 +13,7 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/umi-time/umi-widgets.git"
+    "url": "git+https://github.com/umi-time/umi-widgets.git"
   },
   "homepage": "https://www.umitime.com/",
   "keywords": [
