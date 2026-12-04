@@ -84,8 +84,3 @@ export class UmiOption extends HTMLElement {
   }
 }
 
-declare global {
-  interface HTMLElementTagNameMap {
-    "umi-option": UmiOption;
-  }
-}

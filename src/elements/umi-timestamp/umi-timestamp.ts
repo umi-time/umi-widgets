@@ -276,8 +276,3 @@ export class UmiTimestamp extends HTMLElement {
   }
 }
 
-declare global {
-  interface HTMLElementTagNameMap {
-    "umi-timestamp": UmiTimestamp;
-  }
-}

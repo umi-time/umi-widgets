@@ -1029,8 +1029,3 @@ export class UmiWorldMap extends HTMLElement {
   }
 }
 
-declare global {
-  interface HTMLElementTagNameMap {
-    "umi-world-map": UmiWorldMap;
-  }
-}

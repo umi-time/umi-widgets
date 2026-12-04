@@ -119,8 +119,3 @@ export class UmiTimelineRow extends HTMLElement {
   }
 }
 
-declare global {
-  interface HTMLElementTagNameMap {
-    "umi-timeline-row": UmiTimelineRow;
-  }
-}

@@ -341,8 +341,3 @@ export class UmiReadout extends HTMLElement {
   }
 }
 
-declare global {
-  interface HTMLElementTagNameMap {
-    "umi-readout": UmiReadout;
-  }
-}

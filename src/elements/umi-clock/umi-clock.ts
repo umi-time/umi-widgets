@@ -1078,8 +1078,3 @@ export class UmiClock extends HTMLElement {
   }
 }
 
-declare global {
-  interface HTMLElementTagNameMap {
-    "umi-clock": UmiClock;
-  }
-}

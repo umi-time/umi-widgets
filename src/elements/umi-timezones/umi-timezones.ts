@@ -121,8 +121,3 @@ export class UmiTimezones extends HTMLElement {
   }
 }
 
-declare global {
-  interface HTMLElementTagNameMap {
-    "umi-timezones": UmiTimezones;
-  }
-}

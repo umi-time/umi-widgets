@@ -69,8 +69,3 @@ export class UmiTip extends HTMLElement {
   }
 }
 
-declare global {
-  interface HTMLElementTagNameMap {
-    "umi-tip": UmiTip;
-  }
-}

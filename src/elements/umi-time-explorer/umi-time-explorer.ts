@@ -445,8 +445,3 @@ export class UmiTimeExplorer extends HTMLElement {
   }
 }
 
-declare global {
-  interface HTMLElementTagNameMap {
-    "umi-time-explorer": UmiTimeExplorer;
-  }
-}

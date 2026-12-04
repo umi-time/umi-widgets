@@ -30,6 +30,24 @@ npx jsr add @umi-time/widgets
 
 ## Usage
 
+### TypeScript Support
+
+To avoid mutating global types automatically, `@umi-time/widgets` exports an opt-in `UmiElementTagNameMap` interface rather than augmenting `HTMLElementTagNameMap` directly.
+
+Without global augmentation, DOM queries return a generic `Element | null` unless you pass a type parameter (`document.querySelector<UmiClock>("umi-clock")`). To enable automatic tag-name inference across your project, add this to a declaration file (e.g., `src/global.d.ts`):
+
+```ts
+import type { UmiElementTagNameMap } from "@umi-time/widgets";
+
+declare global {
+  interface HTMLElementTagNameMap extends UmiElementTagNameMap {}
+}
+
+// Now automatically typed as UmiClock | null:
+const clock = document.querySelector("umi-clock");
+```
+
+
 ### Register All Widgets
 
 Import the package root to register all custom elements globally:

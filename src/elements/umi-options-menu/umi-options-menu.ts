@@ -277,8 +277,3 @@ export class UmiOptionsMenu extends HTMLElement {
   }
 }
 
-declare global {
-  interface HTMLElementTagNameMap {
-    "umi-options-menu": UmiOptionsMenu;
-  }
-}

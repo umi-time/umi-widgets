@@ -421,8 +421,3 @@ export class UmiTipRotator extends HTMLElement {
   }
 }
 
-declare global {
-  interface HTMLElementTagNameMap {
-    "umi-tip-rotator": UmiTipRotator;
-  }
-}

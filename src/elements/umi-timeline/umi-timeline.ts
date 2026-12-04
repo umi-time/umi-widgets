@@ -896,8 +896,3 @@ export class UmiTimeline extends HTMLElement {
   }
 }
 
-declare global {
-  interface HTMLElementTagNameMap {
-    "umi-timeline": UmiTimeline;
-  }
-}

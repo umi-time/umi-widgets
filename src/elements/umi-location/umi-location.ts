@@ -159,8 +159,3 @@ if (!customElements.get("umi-location")) {
   customElements.define("umi-location", UmiLocation);
 }
 
-declare global {
-  interface HTMLElementTagNameMap {
-    "umi-location": UmiLocation;
-  }
-}
