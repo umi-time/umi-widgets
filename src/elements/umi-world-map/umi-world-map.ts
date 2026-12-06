@@ -657,7 +657,13 @@ export class UmiWorldMap extends HTMLElement {
       this.cursorLatitude = pos.latitude;
       this.cursorLongitude = pos.longitude;
 
-      this.render();
+      this.updateCursorClock(this.getCurrentTime());
+
+      this.dispatchEvent(
+        new CustomEvent("umi-location-hover", {
+          detail: pos,
+        }),
+      );
     });
   }
 
@@ -1028,4 +1034,3 @@ export class UmiWorldMap extends HTMLElement {
     return label;
   }
 }
-

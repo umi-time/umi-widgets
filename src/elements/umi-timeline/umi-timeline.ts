@@ -4,6 +4,9 @@ import { clampLatitude, clampLongitude } from "../../shared/coordinates";
 import { UmiReadout } from "../umi-readout";
 import { UmiTimelineRow } from "./umi-timeline-row";
 
+import "../umi-readout";
+import "./umi-timeline-row";
+
 /**
  * Supported attributes for the <umi-timeline> element.
  */

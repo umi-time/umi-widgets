@@ -16,9 +16,16 @@ export type UmiTimeExplorerAttribute = "mode";
  */
 export type UmiTimeExplorerMode = "datetime" | "day" | "time";
 
-const DATE_FORMATTER = new Intl.DateTimeFormat(undefined, {
+const LONG_DATE_FORMATTER = new Intl.DateTimeFormat(undefined, {
   year: "numeric",
   month: "long",
+  day: "numeric",
+  timeZone: "UTC",
+});
+
+const SHORT_DATE_FORMATTER = new Intl.DateTimeFormat(undefined, {
+  year: "numeric",
+  month: "numeric",
   day: "numeric",
   timeZone: "UTC",
 });
@@ -51,7 +58,8 @@ export class UmiTimeExplorer extends HTMLElement {
   private selectedDayOffset = 0;
   private selectedUmiOffset = 0;
 
-  private umiDateElement!: HTMLDivElement;
+  private umiDateLongElement!: HTMLDivElement;
+  private umiDateShortElement!: HTMLDivElement;
   private umiReadoutElement!: HTMLElement;
 
   private dayContainerElement!: HTMLDivElement;
@@ -160,6 +168,10 @@ export class UmiTimeExplorer extends HTMLElement {
 
         .selection-date {
           font-weight: 600;
+        }
+
+        .selection-date-short {
+          display: none;
         }
 
         .selection-time {
@@ -276,6 +288,74 @@ export class UmiTimeExplorer extends HTMLElement {
         .btn-modern.gray:focus-visible {
           outline: 2px solid #60a5fa;
         }
+
+        @media (max-height: 500px) {
+          /* Put sliders, Live button, and Date/Time readout all on ONE single horizontal row */
+          .explorer {
+            flex-direction: row;
+            align-items: center;
+            padding: 0.35rem 0.75rem;
+            gap: 0.75rem;
+          }
+
+          .datetime-control {
+            flex: 1 1 auto;
+            align-items: center;
+            gap: 0.5rem;
+          }
+
+          /* Put Day and Time sliders side-by-side instead of stacked */
+          .datetime-slider-container {
+            flex-direction: row;
+            align-items: center;
+            gap: 0.75rem;
+          }
+
+          .control {
+            flex: 1 1 0;
+            min-width: 0;
+            gap: 0;
+          }
+
+          /* Tighten label overlap and side padding so sliders stay wide on landscape phones */
+          .control .header {
+            font-size: 0.8rem;
+            margin-bottom: -1.45rem;
+          }
+
+          .slider-container {
+            padding: 0 2.6rem;
+          }
+
+          .btn-modern {
+            min-height: 30px;
+            padding: 4px 10px;
+            font-size: 0.85rem;
+          }
+
+          /* Keep the selected date & umi-readout compact on the right */
+          .selection {
+            flex: 0 0 auto;
+            flex-direction: column;
+            align-items: flex-end;
+            gap: 0;
+            font-size: 0.85rem;
+            line-height: 1.2;
+            white-space: nowrap;
+          }
+
+          .selection-time {
+            font-size: 0.85rem;
+          }
+
+          .selection-date-long {
+            display: none;
+          }
+
+          .selection-date-short {
+            display: inline;
+          }
+        }
       </style>
 
       <div class="explorer">
@@ -322,15 +402,22 @@ export class UmiTimeExplorer extends HTMLElement {
         </div>
 
         <div class="selection">
-          <div class="selection-date"></div>
+          <div class="selection-date">
+            <span class="selection-date-long"></span>
+            <span class="selection-date-short"></span>
+          </div>
           <umi-readout class="selection-time"></umi-readout>
         </div>
 
       </div>
     `;
 
-    this.umiDateElement = this.shadowRootRef.querySelector(
-      ".selection-date",
+    this.umiDateLongElement = this.shadowRootRef.querySelector(
+      ".selection-date-long",
+    ) as HTMLDivElement;
+
+    this.umiDateShortElement = this.shadowRootRef.querySelector(
+      ".selection-date-short",
     ) as HTMLDivElement;
 
     this.umiReadoutElement = this.shadowRootRef.querySelector(
@@ -406,7 +493,8 @@ export class UmiTimeExplorer extends HTMLElement {
   private updateDisplay(): void {
     const selectedDate = this.getSelectedDate();
 
-    this.umiDateElement.textContent = DATE_FORMATTER.format(selectedDate);
+    this.umiDateLongElement.textContent = LONG_DATE_FORMATTER.format(selectedDate);
+    this.umiDateShortElement.textContent = SHORT_DATE_FORMATTER.format(selectedDate);
 
     this.umiReadoutElement.setAttribute("value", selectedDate.toISOString());
 
@@ -444,4 +532,3 @@ export class UmiTimeExplorer extends HTMLElement {
     );
   }
 }
-

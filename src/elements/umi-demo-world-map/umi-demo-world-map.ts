@@ -1,3 +1,10 @@
+import "../umi-world-map";
+import "../umi-timezones";
+import "../umi-location";
+import "../umi-time-explorer";
+import "../umi-tip-rotator";
+import "../umi-options-menu";
+
 const MAP_LAYER_LATITUDE = "latitude";
 const MAP_LAYER_LONGITUDE = "longitude";
 const MAP_LAYER_TERMINATOR = "terminator";
@@ -56,23 +63,32 @@ export class UmiDemoWorldMap extends HTMLElement {
           flex: 1 1 auto;
           overflow: auto;
           min-height: 0;
+          display: flex;
+          container-type: size;
         }
 
         .map-content {
           display: flex;
-          align-items: center;
-          width: 100%;
-          height: 100%;
+          min-width: 100%;
+          min-height: 100%;
         }
 
-        @media (max-aspect-ratio: 1652/1220) {
+        umi-world-map {
+          display: block;
+          aspect-ratio: 1652 / 1229;
+          flex-shrink: 0;
+        }
+
+        /* Container is taller/narrower than 1652:1229 -> lock height to 100%, overflow horizontally */
+        @container (max-aspect-ratio: 1652/1229) {
           umi-world-map {
             height: 100%;
             width: auto;
           }
         }
 
-        @media (min-aspect-ratio: 1652/1220) {
+        /* Container is wider/shorter than 1652:1229 -> lock width to 100%, overflow vertically */
+        @container (min-aspect-ratio: 1652/1229) {
           umi-world-map {
             width: 100%;
             height: auto;
@@ -94,8 +110,9 @@ export class UmiDemoWorldMap extends HTMLElement {
           min-height: 4rem;
           padding: 0.5rem 1rem;
           text-align: center;
-          background: rgba(255,255,255,.2);
+          background: rgba(255,255,255,.25);
           pointer-events: none;
+          backdrop-filter: blur(0.5px);
         }
 
         umi-options-menu {
@@ -103,6 +120,7 @@ export class UmiDemoWorldMap extends HTMLElement {
           top: 12px;
           left: 12px;
         }
+
       </style>
 
       <section class="control-panel">

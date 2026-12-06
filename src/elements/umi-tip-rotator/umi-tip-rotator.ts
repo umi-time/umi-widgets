@@ -1,6 +1,8 @@
 // src/elements/umi-tip-rotator/umi-tip-rotator.ts
 
-import { UmiTip } from "../umi-tip/umi-tip";
+import { UmiTip } from "../umi-tip";
+
+import "../umi-tip";
 
 /**
  * Supported attributes for the <umi-tip-rotator> element.
@@ -420,4 +422,3 @@ export class UmiTipRotator extends HTMLElement {
     ) as HTMLDivElement;
   }
 }
-

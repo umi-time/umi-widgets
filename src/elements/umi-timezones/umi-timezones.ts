@@ -1,6 +1,6 @@
 // src/elements/umi-timezones/umi-timezones.ts
 
-import { UmiWorldMap } from "../umi-world-map/umi-world-map";
+import { UmiWorldMap } from "../umi-world-map";
 import {
   GeoJsonFeatureCollection,
   renderTimeZones,

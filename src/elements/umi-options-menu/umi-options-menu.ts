@@ -124,8 +124,8 @@ export class UmiOptionsMenu extends HTMLElement {
 
         .menu {
           position: absolute;
-          top: 36px;
-          left: 0;
+          top: 0;
+          left: 36px;
           width: max-content;
           max-width: 80vw;
           display: none;

@@ -1,6 +1,6 @@
 {
   "name": "@umi-time/widgets",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Official Web Components and interactive UI widgets for Umi‑Time",
   "author": "Daniel Brannon <contact@umitime.com> and Umi-Time contributors",
   "publishConfig": {
@@ -28,14 +28,7 @@
     "clock"
   ],
   "type": "module",
-  "sideEffects": [
-    "./dist/index.js",
-    "./dist/index.cjs",
-    "./dist/elements/**/*.js",
-    "./dist/elements/**/*.cjs",
-    "./dist/**/*.css",
-    "./src/elements/**/*.ts"
-  ],
+  "sideEffects": true,
   "main": "./dist/index.cjs",
   "module": "./dist/index.js",
   "types": "./dist/index.d.ts",

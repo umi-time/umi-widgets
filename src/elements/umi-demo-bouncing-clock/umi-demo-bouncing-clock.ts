@@ -1,4 +1,8 @@
 import { UmiTimeChangeDetail } from "../umi-time-explorer/umi-time-explorer";
+import "../umi-location";
+import "../umi-time-explorer";
+import "../umi-clock";
+import "../umi-tip-rotator";
 
 /**
  * Supported attributes for the <umi-demo-bouncing-clock> element.
@@ -650,8 +654,6 @@ export class UmiDemoBouncingClock extends HTMLElement {
     if (changed) {
       this.vx = this.randomVelocityAdjustment(this.vx);
       this.vy = this.randomVelocityAdjustment(this.vy);
-
-      console.log(`vx=${this.vx}, vy=${this.vy}`);
     }
   }
 
