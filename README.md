@@ -1,5 +1,9 @@
 # Umi‑Time Web Components
 
+[![npm version](https://img.shields.io/npm/v/@umi-time/widgets.svg)](https://npmjs.com/package/@umi-time/widgets)
+[![JSR](https://jsr.io/badges/@umi-time/widgets)](https://jsr.io/@umi-time/widgets)
+[![JSR Score](https://jsr.io/badges/@umi-time/widgets/score)](https://jsr.io/@umi-time/widgets)
+
 `umi-widgets` is the official collection of framework-independent Web Components for **Umi‑Time**, a UTC-based representation standard that presents universal time in a locally meaningful way.
 
 Built on top of [`umi-time`](https://github.com/umi-time/umi-time-js), it provides reusable custom elements for displaying, exploring, and teaching Umi‑Time across plain HTML and modern frameworks including React, Vue, Svelte, Ember, and Angular.
